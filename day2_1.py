@@ -5,22 +5,13 @@ def load_input():
         return file.read()
 
 data=load_input()
-kolejnosc = {'r':0,
-             'v':1,
-             'b':2,
-             'g':3,
-             'y':4,
-             'o':5}
-newdata = sorted(data, key=kolejnosc.get)
 
-print(newdata[:5])
+print(data[:5])
 sequenorg='oygbvr'
 licznik = 0
 sequen=''
 
-
-
-for i in newdata:
+for i in data:
     if len(sequen)<7:
         sequen += sequenorg
     print(i)
@@ -28,7 +19,7 @@ for i in newdata:
     licznik += sequen.index(i)+1
     print(licznik)
     sequen=sequen[(sequen.index(i)+1):]
-#    print(sequen)
+    print(sequen)
 
 
 
